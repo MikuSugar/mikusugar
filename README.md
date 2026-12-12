@@ -128,7 +128,7 @@
             <img src="https://avatars2.githubusercontent.com/u/54529611" width="100px;" alt="weigu520"/>
         </a>
         <br />
-        <a href="https://github.com/weigu520">weigu520</a>
+        <a href="https://github.com/weigu520">weigu</a>
     </td>
     <td align="center">
         <a href="https://github.com/ruimin-z">
